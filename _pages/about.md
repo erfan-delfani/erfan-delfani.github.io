@@ -26,8 +26,8 @@ I am a PhD candidate in the <a href="https://liu.se/en/organisation/liu/ida" tar
 Before my PhD, I spent seven years in industrial R&D on RF, communication and sensing systems, taking them from requirements to working products. This combination of theory and hands-on engineering shapes how I approach research.
 
 **Research areas**
+* RF sensing and communication
 * Semantics-aware communication for 6G and IoT
-* Integrated RF sensing and communication
 * Integrated terrestrial and non-terrestrial (satellite) networks
 * Real-time monitoring and control under energy constraints
 
